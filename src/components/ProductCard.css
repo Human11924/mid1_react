@@ -1,0 +1,16 @@
+.product__img {
+    width: 200px;
+    height: auto;
+}
+
+
+
+.product {
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+}
+
+.product:hover {
+    background-color: rgb(250, 162, 162);
+}
